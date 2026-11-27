@@ -1,0 +1,8 @@
+{
+  "name": "Remix Reunion Attend",
+  "description": "Aplikasi manajemen dan absensi kehadiran reuni digital dengan QR Code, kartu peserta digital, pembayaran, acara, laporan, dan statistik real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

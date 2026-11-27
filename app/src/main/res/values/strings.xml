@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Reunion Attend</string>
+    <string name="app_subtitle">Sistem Manajemen &amp; Absensi Reuni</string>
+    <string name="welcome_reunion_banner">SELAMAT DATANG DI REUNI KITA!</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_scanner">Absensi QR</string>
+    <string name="nav_participants">Peserta</string>
+    <string name="nav_payments">Pembayaran</string>
+    <string name="nav_events">Acara &amp; Jadwal</string>
+    <string name="nav_digital_card">Kartu Digital</string>
+    <string name="nav_notifications">Notifikasi</string>
+    <string name="nav_reports">Laporan</string>
+    <string name="nav_settings">Pengaturan</string>
+    <string name="nav_logout">Keluar</string>
+</resources>
